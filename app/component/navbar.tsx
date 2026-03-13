@@ -18,7 +18,11 @@ export default function Navbar() {
       </div>
 
       <nav className="navbar">
-        <div className="logo">TALE</div>
+        <div className="container navbar-container">
+          <div className="logo">
+            <img src="/images/logo.png" alt="Company Logo" />
+          </div>
+        </div>
         <div className="nav-links">
           <Link href="/">HOME</Link>
           <Link href="/contact">CONTACT</Link>

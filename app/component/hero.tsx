@@ -25,7 +25,7 @@ export default function HomeSection() {
 
       <div className="home-image">
         <Image
-          src="/images/banner-right.png"
+          src="/images/about-us-image.jpg"
           alt="Home Banner"
           width={600}
           height={500}

@@ -1,5 +1,5 @@
-import HomeSection from "@/components/Home"
-import About from "@/components/About"
+import HomeSection from "@/app/component/hero"
+import About from "@/app/component/about"
 
 export default function Page() {
   return (

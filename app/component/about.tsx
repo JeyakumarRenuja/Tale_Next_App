@@ -2,7 +2,7 @@ export default function About() {
   return (
     <section className="about-section">
       <div className="about-image">
-        <img src="/images/about-us-image.jpg" alt="About" />
+        <img src="/images/video-thumb.jpg" alt="video Thumbnail" />
       </div>
 
       <div className="about-text">

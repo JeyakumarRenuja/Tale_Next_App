@@ -1,5 +1,5 @@
 import "./globals.css"
-import Navbar from "@/components/Navbar"
+import Navbar from "./component/navbar"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
